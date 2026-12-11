@@ -87,14 +87,7 @@ pyinstaller --onefile --windowed tapo_screen_sync.py
 
 The executable appears in the dist folder.
 
-Status
-
-Early version, developed with AI assistance and tested against a limited range of hardware. Bug reports and pull requests are welcome, especially with your light model and the red log lines from the app.
-
-Credits
+Credits me 
 
 Built on the tapo Python library for device control and mss for screen capture.
 
-License
-
-Add a license of your choice (for example MIT) before publishing.
